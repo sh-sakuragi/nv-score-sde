@@ -1,8 +1,8 @@
 # Efficient Sampling for Score-Based Generative Models via Ninomiya–Victoir Splitting
 
 **Shumpei Sakuragi** (Universal Shell Programming Laboratory)  
-NeurIPS 2026 Workshop: AI for Stochastic Dynamics (STODY), poster.
-Paper: [OpenReview 9h7aWDPzOq](https://openreview.net/forum?id=9h7aWDPzOq).
+NeurIPS 2026 Workshop: AI for Stochastic Dynamics (STODY).
+Paper: [OpenReview 9h7aWDPzOq](https://openreview.net/forum?id=9h7aWDPzOq). Poster: [`poster.pdf`](poster.pdf).
 
 Sampling a score-based model means integrating a reverse-time SDE, and the cost is the number of
 score evaluations (NFE). The Ninomiya–Victoir (NV) scheme, a weak-order-2 scheme from mathematical
@@ -12,6 +12,8 @@ compare them with Euler–Maruyama (EM) at equal NFE, using the pretrained VP-SD
 [Song et al. (2021)](https://github.com/yang-song/score_sde_pytorch).
 
 ## From the poster
+
+How each part of the [poster](poster.pdf) maps to this repository:
 
 | On the poster | Code and command | Recorded numbers |
 |---|---|---|
@@ -146,6 +148,7 @@ evaluation.py          FID / IS
 models/, configs/      score networks of Song et al. (DDPM++, DDPM)
 scripts/               compare_samplers.py (experiments), t4_fast.py (network backends), plots
 results/               the numbers above
+poster.pdf             the poster
 tests/                 weak order on Gaussian data with the exact score, pinned outputs, guards
 ```
 
