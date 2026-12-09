@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+
+# downloaded or computed locally
+checkpoints/
+data/
+assets/stats/
+runs/
+figures/
+*.npz
+*.pth

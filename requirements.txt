@@ -1,0 +1,8 @@
+# Install torch and torchvision for your platform first: https://pytorch.org
+torch>=2.1
+torchvision
+numpy
+ml-collections
+torchmetrics[image]
+matplotlib
+pytest
